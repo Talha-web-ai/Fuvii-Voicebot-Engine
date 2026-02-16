@@ -1,0 +1,14 @@
+/**
+ * Defines structured sales conversation stages
+ */
+
+export const STAGES = {
+  GREETING: "GREETING",
+  QUALIFICATION: "QUALIFICATION",
+  PITCH: "PITCH",
+  OBJECTION: "OBJECTION",
+  BOOKING: "BOOKING",
+  CONFIRMATION: "CONFIRMATION",
+  ESCALATION: "ESCALATION",
+  END: "END"
+};

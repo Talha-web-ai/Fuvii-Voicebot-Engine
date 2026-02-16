@@ -1,0 +1,14 @@
+{
+  "name": "fuvii-sales-voice-engine",
+  "version": "1.0.0",
+  "description": "Multi-tenant AI sales voice engine backend logic",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "uuid": "^9.0.0"
+  }
+}
